@@ -59,7 +59,8 @@
 <script>
 async function loadData() {
     try {
-        const response = await fetch("https://szsvzs.bakalari.cz/next/zmeny.aspx");
+        const response = await fetch("https://shy-glade-a48b.petra-juklova.workers.dev/");
+
         const text = await response.text();
 
         const parser = new DOMParser();
@@ -85,3 +86,4 @@ loadData();
 
 </body>
 </html>
+
